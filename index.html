@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Playlist Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Playlist Dashboard</h1>
+    <button class="btn btn-primary" id="createPlaylistBtn">Create Playlist</button>
+  </header>
+
+  <div class="filters">
+    <input type="date" id="startDate" />
+    <input type="date" id="endDate" />
+    <select id="streamSelect"><option>Stream</option></select>
+    <select id="platformSelect"><option>Platform</option></select>
+    <select id="playlistIdSelect"><option>Playlist ID</option></select>
+
+    <div class="actions">
+      <button class="btn" id="applyBtn">Apply</button>
+      <button class="btn" id="resetBtn">Reset & Apply</button>
+    </div>
+  </div>
+
+  <div class="table-container">
+    <div class="status-bar">
+      <button class="btn status-btn blue" id="wipBtn">Work In Progress</button>
+      <button class="btn status-btn purple" id="sentBtn">Sent to Playout</button>
+      <button class="btn status-btn cyan" id="mergeBtn">Merge Report</button>
+      <button class="btn status-btn red" id="deleteBtn">Delete Template</button>
+
+      <div class="search">
+        <input type="text" id="searchInput" placeholder="Search..." />
+        <button class="btn" id="refreshBtn">Refresh</button>
+      </div>
+    </div>
+
+    <table id="playlistTable">
+      <thead>
+        <tr>
+          <th>Select</th>
+          <th>Tournament / Event</th>
+          <th>Playlist Name</th>
+          <th>Playlist ID</th>
+          <th>Playlist Identity</th>
+          <th>Version</th>
+          <th>Playlist Date</th>
+          <th>Playlist Start Time</th>
+          <th>Match Number</th>
+          <th>Match Details</th>
+          <th>Stream</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td colspan="11" style="text-align:center;">No Playlist Found</td></tr>
+      </tbody>
+    </table>
+
+    <div class="pagination">
+      <span id="recordCount">Showing 1 to 0 of 0 Records</span>
+      <div>
+        <button class="btn" id="prevPage">&lt;</button>
+        <button class="btn" id="nextPage">&gt;</button>
+        <select id="pageSize">
+          <option>10</option>
+          <option>25</option>
+          <option>50</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

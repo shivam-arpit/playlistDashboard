@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Playlist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Create Playlist</h1>
+    <button class="btn btn-primary" onclick="window.location.href='index.html'">Back to Dashboard</button>
+  </header>
+
+  <div class="form-container">
+    <div class="section">
+      <div class="section-header">
+        <span>− Playlist Meta Details</span>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Playlist Date *</label>
+          <input type="date" id="playlistDate" />
+        </div>
+        <div class="form-group">
+          <label>Channel Name*</label>
+          <select id="channelSelect">
+            <option value="">Select Channel</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Stream*</label>
+          <select id="streamSelect">
+            <option value="">Select Stream</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Platform*</label>
+          <select id="platformSelect">
+            <option value="">Select Platform</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Start Time*</label>
+          <input type="time" id="startTime" value="06:00:00" />
+        </div>
+
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" id="playlistName" placeholder="ChannelName_Day_Stream_Platform" readonly />
+        </div>
+
+        <div class="form-group">
+          <label>Description</label>
+          <input type="text" id="playlistDesc" placeholder="Enter Playlist Description" />
+        </div>
+
+        <div class="form-group">
+          <label>Template</label>
+          <select id="templateSelect">
+            <option>Select from saved Template</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- COLLAPSIBLE LAYOUT SECTION -->
+    <div class="section collapsed">
+      <div class="section-header">
+        <span>+ Playlist Layout & Compose</span>
+      </div>
+      <!-- Layout container will be inserted here by JavaScript -->
+    </div>
+
+    <div class="form-actions">
+      <button class="btn btn-yellow" id="saveTemplate"> Save as Template</button>
+      <button class="btn btn-yellow" id="viewDashboard"> View Dashboard</button>
+      <button class="btn btn-green" id="saveBtn">Save</button>
+      <button class="btn btn-green" id="saveExitBtn">Save and Exit</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
